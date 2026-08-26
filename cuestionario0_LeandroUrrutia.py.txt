@@ -46,9 +46,7 @@ respuestas["Moneda"] = [
 0.495, # 1. Reverso (Sello)
 0.01, # 2. Canto (Borde)
 """
-Justifique
-"No hay información que indique que la moneda solo puede caer cara o seca, se deja cierta probabilidad marginal a que sea canto"",
-]
+No hay información que indique que la moneda solo puede caer cara o seca, se deja cierta probabilidad marginal a que sea canto""",]
 
 # %% [markdown]
 # ### 1.1 Cajas
@@ -67,9 +65,8 @@ respuestas["Cajas"] = [
 1/3, # 2. Caja 2
 0, # 3. Otro lugar
 """
-Justifique
-"Se maximiza la incertidumbre. Se reparte la creencia en forma pareja, compatible con los datos considerarndo la información disponible"",
-]
+Se maximiza la incertidumbre. Se reparte la creencia en forma pareja, compatible con los datos considerarndo la información disponible"",
+"""]
 
 # %% [markdown]
 # ### Mentir
@@ -90,14 +87,12 @@ respuestas["Mentir"] = [
 0.02, # 3. Mínima incertidumbre (entropía) dada la información disponible (restricciones)
 0.01, # 4. Ninguna de las anteriores
 """
-Justifique
-"La definición de la clase 1.1 del principio de no mentir se representa mejor por la opción 2, 
+La definición de la clase 1.1 del principio de no mentir se representa mejor por la opción 2, 
 que representa el uso de la infomación disponible sin afirmar mas de lo que se conoce 
 (repartiendo las creencias, máxima incertidumbre).Igual interpreto que la opción 0 incluye algo correcto aunque no considera la información disponible.
 Asigno cierta probabilidad a las otras opciones, ya que no tengo certeza absoluta de que 
 sean una definición matemática como dice la pregunta.
-"",
-]
+""",]
 
 # %% [markdown]
 # ### Universos
@@ -132,10 +127,8 @@ respuestas["Universos"] = [
 1/4, # 7. Regalo = 3, Abren = 2
 0, # 8. Regalo = 3, Abren = 3
 """
-Justifique
-"A partir de lo expresado en la consigna puedo poner 0 en la opciones donde coincide Regalo  y Abren, ya que nunca van a mostar la caja que tiene el regalo.
-Tambien pongo en 0 los casos adicionales donde abre caja 1, porque es la que reservamos y no pueden hacerlo. Reparto la creencia en el resto"",
-]
+A partir de lo expresado en la consigna puedo poner 0 en la opciones donde coincide Regalo  y Abren, ya que nunca van a mostar la caja que tiene el regalo.
+Tambien pongo en 0 los casos adicionales donde abre caja 1, porque es la que reservamos y no pueden hacerlo. Reparto la creencia en el resto""",]
 
 
 # %% [markdown]
@@ -161,11 +154,9 @@ respuestas["Historia"] = [
 0.03, # 4. Siglo 17
 0.03, # 5. Antes
 """
-Justifique
-"En la introducción de la meteria se menciona que desde el siglo 18 se usa el mimso sistema de razonamiento en incertidumbre.
+En la introducción de la meteria se menciona que desde el siglo 18 se usa el mimso sistema de razonamiento en incertidumbre.
 Pero no estoy seguro que esa sea el primer uso o solo se planteó y en la práctica se uso después, asi que reparto las probabilidades dando un poco mas a Siglo 18,
-luego al 19, 20, 21 y menos al 17 y antes"",
-]
+luego al 19, 20, 21 y menos al 17 y antes""",]
 
 
 # %% [markdown]
@@ -183,9 +174,7 @@ respuestas["Conjunta"] = [
 0.05, # 1. A veces
 0., # 2. Nunca
 """
-Justifique
-"Esta igualdad se describe como descomposición condicional en la teórica. Asigno cierta probabilidad a A veces porque desconozco si existen excepciones"",
-]
+Esta igualdad se describe como descomposición condicional en la teórica. Asigno cierta probabilidad a A veces porque desconozco si existen excepciones""",]
 
 
 # %% [markdown]
@@ -203,10 +192,8 @@ respuestas["Independencia"] = [
 0.5, # 1. A veces
 0.5, # 2. Nunca
 """
-Justifique
-"Se asume que P(A|B)=P(A) y no P(A|B)=P(B) como dice el enunciado. Se asume que si A es independiente de B, B es independiete de A, por lo tanto P(B|A)=P(B)
-y la igualdad es cierta "",
-]
+Se asume que P(A|B)=P(A) y no P(A|B)=P(B) como dice el enunciado. Se asume que si A es independiente de B, B es independiete de A, por lo tanto P(B|A)=P(B)
+y la igualdad es cierta """,]
 
 
 # %% [markdown]
@@ -237,9 +224,7 @@ respuestas["Descomposiciones"] = [
 0, # 7. N ^ N - 1
 0, # 8. N ^ N
 """
-Justifique
-"Hay N! combinaciones posibles"",
-]
+Hay N! combinaciones posibles""",]
 
 
 # %% [markdown]
@@ -258,9 +243,7 @@ respuestas["Teorema de Bayes"] = [
 0, # 1. A veces
 0, # 2. Nunca
 """
-Justifique
-"El denominadro representa al dato observado, que no depende de la hiopesis evaluada."",
-]
+El denominadro representa al dato observado, que no depende de la hiopesis evaluada.""",]
 
 
 
@@ -280,9 +263,7 @@ respuestas["Predicciones"] = [
 0.4, # 1. A veces
 0.3, # 2. Nunca
 """
-Justifique
-"No tengo claro si existir cierta dependencia entre los datos que imponga cierto orden"",
-]
+No tengo claro si existir cierta dependencia entre los datos que imponga cierto orden""",]
 
 
 # %% [markdown]
@@ -300,9 +281,7 @@ respuestas["Valor de verdad"] = [
 1/3, # 1. A veces
 1/3, # 2. Nunca
 """
-Justifique
-"No se, se reparte la creencia en forma pareja"",
-]
+No se, se reparte la creencia en forma pareja""",]
 
 
 # %% [markdown]
@@ -326,9 +305,7 @@ respuestas["Teorías causales"] = [
 0, # 3. No son comparables porque los modelos causales solo explican, no predicen.
 0, # 4. Ninguna de las anteriores
 """
-Justifique
-"Teniendo en cuenta que el modelo corresponde con la realidad cuasal siempre dará la mejor predicción, tal como se indica en la introducción teórica"",
-]
+Teniendo en cuenta que el modelo corresponde con la realidad cuasal siempre dará la mejor predicción, tal como se indica en la introducción teórica""",]
 
 
 # %% [markdown]
@@ -347,9 +324,7 @@ respuestas["Predicción e información"] = [
 0.1, # 1. A veces
 0.8, # 2. Nunca
 """
-Justifique
-"En una buena predicción ocurre aquello con mas probabilidad asignada, por lo que la información (sorpresa) es menor"",
-]
+En una buena predicción ocurre aquello con mas probabilidad asignada, por lo que la información (sorpresa) es menor""",]
 
 
 # %% [markdown]
@@ -368,9 +343,7 @@ respuestas["Modelos e información"] = [
 0.1, # 1. A veces
 0.8, # 2. Nunca
 """
-Justifique
-"Dichos modelos estían asociados a la ocurrencia de los eventos menos problables, lo que indica mala predicción"",
-]
+Dichos modelos estían asociados a la ocurrencia de los eventos menos problables, lo que indica mala predicción""",]
 
 # %% [markdown]
 # ### Evaluación de modelos
@@ -387,9 +360,7 @@ respuestas["Evaluación de modelos"] = [
 1/3, # 1. A veces
 1/3, # 2. Nunca
 """
-Justifique
-"No se, se reparte la creencia en forma pareja"",
-]
+No se, se reparte la creencia en forma pareja""",]
 
 # %% [markdown]
 # ### Contrafactuales
@@ -406,9 +377,7 @@ respuestas["Contrafactuales"] = [
 1/3, # 1. A veces
 1/3, # 2. Nunca
 """
-Justifique
-"No se, se reparte la creencia en forma pareja"",
-]
+No se, se reparte la creencia en forma pareja""",]
 
 
 
@@ -449,9 +418,7 @@ respuestas["Diversificación"] = [
 0, # 9. Recursos asignados a Cara: 0.9
 0, # 10. Recursos asignados a Cara: 1.0
 """
-Justifique
-"Se asume que en las 10000 veces la apuesta es la misma. Se obtuvo por simulación, aunque se observa disminución continua del total"",
-]
+Se asume que en las 10000 veces la apuesta es la misma. Se obtuvo por simulación, aunque se observa disminución continua del total""",]
 
 
 # %% [markdown]
@@ -471,9 +438,7 @@ respuestas["Apuesta individual"] = [
 1, # 0. No
 0, # 1. Sí
 """
-Justifique
-"Según lo simulado el resultado es siempre pérdida"",
-]
+Según lo simulado el resultado es siempre pérdida""",]
 
 
 # %% [markdown]
@@ -495,9 +460,7 @@ respuestas["Teoría de Utilidad Esperada"] = [
 1/3, # 1. A veces
 1/3, # 2. Nunca
 """
-Justifique
-"No se, se reparte la creencia en forma pareja"",
-]
+No se, se reparte la creencia en forma pareja""",]
 
 
 # %% [markdown]
@@ -517,9 +480,7 @@ respuestas["Fondo común"] = [
 1/3, # 1. Indistinto
 1/3, # 2. Sí conviene
 """
-Justifique
-"No se, se reparte la creencia en forma pareja"",
-]
+No se, se reparte la creencia en forma pareja""",]
 
 
 # %% [markdown]
@@ -538,8 +499,6 @@ respuestas["Impuestos"] = [
 1/3, # 1. No cambia
 1/3, # 2. Aumenta
 """
-Justifique
-"No se, se reparte la creencia en forma pareja"",
-]
+No se, se reparte la creencia en forma pareja""",]
 
 
